@@ -124,3 +124,29 @@ Postman - API testing
 
 Jest - Testing framework
 
+
+## Team Members (Roles & Responsibilities)
+
+<img src="https://github.com/user-attachments/assets/4445d333-0890-4f40-a0f6-a82a022f8d4c" width="250" height="250" alt="jk">
+<img src="https://github.com/user-attachments/assets/04fb2fcf-ccf8-4020-be0a-1cf3d1b6023b" width="250" height="250" alt="np">
+<img src="https://github.com/user-attachments/assets/6c3c9a7d-ef18-44a0-9c7c-271717762021" width="250" height="250" alt="1000125200">
+
+**Member 1- Jash Berawala**
+(Full Stack Lead)
+
+**Member 2- Niraj Patil**
+(ML Engineer)
+
+**Member 3- Chetan Patel**
+(DevOps Engineer)
+
+**Member 4- Jay Shah**
+(Frontend Developer)
+
+## CS691 Spring 2026 Deliverables
+
+### Deliverables 1  
+>  * [Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)
+
+
+
