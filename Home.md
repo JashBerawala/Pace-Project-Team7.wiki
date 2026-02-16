@@ -1,0 +1,126 @@
+
+***
+# FaceFind - AI-Powered Event Photo Discovery
+
+## 📋 Project Description
+
+FaceFind is an intelligent web-based platform that revolutionizes how event photographers manage and distribute photos to attendees. The system leverages advanced facial recognition technology combined with QR code accessibility to automate the photo discovery process.
+
+The platform consists of two primary interfaces: a comprehensive admin dashboard for photographers to manage events and upload photos, and a guest-facing interface that enables attendees to instantly find their photos by taking a selfie.
+
+When a photographer creates an event, the system automatically generates a unique QR code. After uploading event photos, FaceFind's AI engine processes each image using deep learning models to detect and extract facial features, creating mathematical embeddings for each face. These embeddings are then clustered to group photos of the same individuals.
+
+Event attendees scan the QR code at the venue, capture a quick selfie, and the system matches their facial features against the processed database using cosine similarity algorithms. Within seconds, guests receive a personalized gallery containing only photos they appear in, eliminating the need to browse through hundreds or thousands of images.
+
+### Core Features:
+
+✓ End-to-end automation from upload to delivery
+
+✓ AI-powered face detection and matching
+
+✓ Real-time processing with status updates
+
+✓ QR code-based access control
+
+✓ Privacy-first architecture
+
+✓ Sub-5 second photo matching
+
+✓ Scalable for events of any size
+
+### Value Proposition:
+
+Eliminates hours of manual photo sorting for photographers while providing instant gratification to event attendees through intelligent, automated photo discovery.
+
+
+## 🛠️ Project Design - Languages and Tools
+
+### Languages
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="120" height="120"/>
+ <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="120" height="120"/>
+
+JavaScript - Frontend and backend development
+
+Python - Machine learning microservice
+
+HTML5 - Markup
+
+CSS3 - Styling.
+
+### Frontend
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="120" height="120"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="120" height="120"/>
+
+React.js - UI framework
+
+Redux - State management   
+
+Tailwind CSS - Styling framework
+
+
+### Backend
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="120" height="120"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="120" height="120"/>
+
+Node.js - Runtime environment
+
+Express.js - Web framework
+
+Socket.io - Real-time communication
+
+
+
+### Database
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="120" height="120"/>
+
+MongoDB - NoSQL database
+
+Redis - Caching
+
+### Machine Learning
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="120" height="120"/>
+
+PyTorch - Deep learning
+
+OpenCV - Computer vision
+
+NumPy - Numerical computing
+
+FastAPI - ML API framework
+
+InsightFace - Face recognition
+
+MTCNN - Face detection
+
+scikit-learn - Clustering algorithms
+
+
+### Cloud & DevOps
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="120" height="120"/>
+
+AWS S3 - Photo storage
+
+AWS CloudFront - CDN
+
+Docker - Containerization
+
+Nginx - Reverse proxy
+
+Git/GitHub - Version control
+
+GitHub Actions - CI/CD
+
+
+### Development Tools
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="120" height="120"/>
+
+VS Code - IDE
+
+npm - Package manager
+
+Postman - API testing
+
+Jest - Testing framework
+
