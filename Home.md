@@ -33,120 +33,103 @@ Event attendees scan the QR code at the venue, capture a quick selfie, and the s
 Eliminates hours of manual photo sorting for photographers while providing instant gratification to event attendees through intelligent, automated photo discovery.
 
 
-## 🛠️ Project Design - Languages and Tools
+## 🛠️ Tech Stack
 
-### Languages
+---
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="120" height="120"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="120" height="120"/>
+### 🌐 Languages
 
-JavaScript - Frontend and backend development
+| Icon | Language | Usage |
+|------|----------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="40" height="40"/> | **JavaScript** | Frontend and backend development |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="40" height="40"/> | **Python** | Machine learning microservice |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" height="40"/> | **HTML5** | Markup |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="40" height="40"/> | **CSS3** | Styling |
 
-Python - Machine learning microservice
+---
 
-HTML5 - Markup
+### 🎨 Frontend
 
-CSS3 - Styling.
+| Icon | Technology | Usage |
+|------|------------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" height="40"/> | **React.js** | UI framework |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="40" height="40"/> | **Redux** | State management |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="40" height="40"/> | **Tailwind CSS** | Styling framework |
 
-### Frontend
+---
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" width="120" height="120"/>    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" width="120" height="120"/>
+### ⚙️ Backend
 
-React.js - UI framework
+| Icon | Technology | Usage |
+|------|------------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="40" height="40"/> | **Node.js** | Runtime environment |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="40" height="40"/> | **Express.js** | Web framework |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="40" height="40"/> | **Socket.io** | Real-time communication |
 
-Redux - State management   
+---
 
-Tailwind CSS - Styling framework
+### 🗄️ Database
 
+| Icon | Technology | Usage |
+|------|------------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="40" height="40"/> | **MongoDB** | NoSQL database |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="40" height="40"/> | **Redis** | Caching |
 
-### Backend
+---
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" width="120" height="120"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/socketio/socketio-original.svg" width="120" height="120"/>
+### 🤖 Machine Learning
 
-Node.js - Runtime environment
+| Icon | Technology | Usage |
+|------|------------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="40" height="40"/> | **PyTorch** | Deep learning |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="40" height="40"/> | **OpenCV** | Computer vision |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="40" height="40"/> | **NumPy** | Numerical computing |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="40" height="40"/> | **FastAPI** | ML API framework |
+| — | **InsightFace** | Face recognition |
+| — | **MTCNN** | Face detection |
+| — | **scikit-learn** | Clustering algorithms |
 
-Express.js - Web framework
+---
 
-Socket.io - Real-time communication
+### ☁️ Cloud & DevOps
 
+| Icon | Technology | Usage |
+|------|------------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40"/> | **AWS S3** | Photo storage |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="40" height="40"/> | **AWS CloudFront** | CDN |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="40" height="40"/> | **Docker** | Containerization |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="40" height="40"/> | **Nginx** | Reverse proxy |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" height="40"/> | **Git / GitHub** | Version control |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="40" height="40"/> | **GitHub Actions** | CI/CD |
 
+---
 
-### Database
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" width="120" height="120"/>
+### 🧰 Development Tools
 
-MongoDB - NoSQL database
-
-Redis - Caching
-
-### Machine Learning
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" width="120" height="120"/>
-
-PyTorch - Deep learning
-
-OpenCV - Computer vision
-
-NumPy - Numerical computing
-
-FastAPI - ML API framework
-
-InsightFace - Face recognition
-
-MTCNN - Face detection
-
-scikit-learn - Clustering algorithms
-
-
-### Cloud & DevOps
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="120" height="120"/>
-
-AWS S3 - Photo storage
-
-AWS CloudFront - CDN
-
-Docker - Containerization
-
-Nginx - Reverse proxy
-
-Git/GitHub - Version control
-
-GitHub Actions - CI/CD
-
-
-### Development Tools
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="120" height="120"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="120" height="120"/>
-
-VS Code - IDE
-
-npm - Package manager
-
-Postman - API testing
-
-Jest - Testing framework
-
-
+| Icon | Tool | Usage |
+|------|------|-------|
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="40" height="40"/> | **VS Code** | IDE |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40"/> | **npm** | Package manager |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40"/> | **Postman** | API testing |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/> | **Jest** | Testing framework |
 ## Team Members (Roles & Responsibilities)
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
 
-<img src="https://github.com/user-attachments/assets/4445d333-0890-4f40-a0f6-a82a022f8d4c" width="250" height="250" alt="jk">
-<img src="https://github.com/user-attachments/assets/04fb2fcf-ccf8-4020-be0a-1cf3d1b6023b" width="250" height="250" alt="np">
-<img src="https://github.com/user-attachments/assets/6c3c9a7d-ef18-44a0-9c7c-271717762021" width="250" height="250" alt="1000125200">
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/4445d333-0890-4f40-a0f6-a82a022f8d4c" width="250" height="250" alt="jk"><br/> Member 1- Jash Berawala <br/>(Full Stack Lead) </td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/04fb2fcf-ccf8-4020-be0a-1cf3d1b6023b" width="250" height="250" alt="np"><br/>Member 2- Niraj Patil <br/>(ML Engineer)</td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/6c3c9a7d-ef18-44a0-9c7c-271717762021" width="250" height="250" alt="1000125200"><br/>Member 3- Chetan Patel <br/>(Database Administrator)</td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/f1fc58ae-5e30-42d0-97c0-456c64bf8a23" width="250" height="250" alt="js"><br/>Member 4- Jay Shah <br/>(Frontend Developer)</td>
+</tr>
+</table>
 
-**Member 1- Jash Berawala**
-(Full Stack Lead)
 
-**Member 2- Niraj Patil**
-(ML Engineer)
 
-**Member 3- Chetan Patel**
-(DevOps Engineer)
-
-**Member 4- Jay Shah**
-(Frontend Developer)
 
 ## CS691 Spring 2026 Deliverables
 
 ### Deliverables 1  
->  * [Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)
+>  * [Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)
 
 
 
