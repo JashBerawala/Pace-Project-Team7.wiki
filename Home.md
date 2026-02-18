@@ -138,6 +138,10 @@ Eliminates hours of manual photo sorting for photographers while providing insta
  **Deliverables 1**  
 >  **[Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)**
 
+>  **[ View Sprint 0 Presentation Video](https://youtu.be/meg4YwK3rj0)**
+
+>  **[📄 Sprint 0 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Deliverable%201%20Sprint%200%20Presentation.pdf)**
+
 ### BurnDown Charts
 >  **[Sprint 0 Retrospective ](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
 
