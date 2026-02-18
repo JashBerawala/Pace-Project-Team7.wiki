@@ -4,6 +4,9 @@
 
 ## 📋 Project Description
 
+> 📄 **[View Project Description PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Project%20Description.pdf)** ||
+> 📝 **[View Project Description DOC](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Project%20Description.docx)**
+
 FaceFind is an intelligent web-based platform that revolutionizes how event photographers manage and distribute photos to attendees. The system leverages advanced facial recognition technology combined with QR code accessibility to automate the photo discovery process.
 
 The platform consists of two primary interfaces: a comprehensive admin dashboard for photographers to manage events and upload photos, and a guest-facing interface that enables attendees to instantly find their photos by taking a selfie.
@@ -31,6 +34,19 @@ Event attendees scan the QR code at the venue, capture a quick selfie, and the s
 ### Value Proposition:
 
 Eliminates hours of manual photo sorting for photographers while providing instant gratification to event attendees through intelligent, automated photo discovery.
+
+
+## Team Members (Roles & Responsibilities)
+<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/4445d333-0890-4f40-a0f6-a82a022f8d4c" width="250" height="250" alt="jk"><br/> Member 1- Jash Berawala <br/>(Full Stack Lead) </td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/04fb2fcf-ccf8-4020-be0a-1cf3d1b6023b" width="250" height="250" alt="np"><br/>Member 2- Niraj Patil <br/>(ML Engineer)</td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/6c3c9a7d-ef18-44a0-9c7c-271717762021" width="250" height="250" alt="1000125200"><br/>Member 3- Chetan Patel <br/>(Database Administrator)</td>
+<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/f1fc58ae-5e30-42d0-97c0-456c64bf8a23" width="250" height="250" alt="js"><br/>Member 4- Jay Shah <br/>(Frontend Developer)</td>
+</tr>
+</table>
+
 
 
 ## 🛠️ Tech Stack
@@ -112,24 +128,20 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40"/> | **npm** | Package manager |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40"/> | **Postman** | API testing |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/> | **Jest** | Testing framework |
-## Team Members (Roles & Responsibilities)
-<table style="width:100%" border="0" cellspacing="0" cellpadding="0">
-  <tr>
-
-<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/4445d333-0890-4f40-a0f6-a82a022f8d4c" width="250" height="250" alt="jk"><br/> Member 1- Jash Berawala <br/>(Full Stack Lead) </td>
-<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/04fb2fcf-ccf8-4020-be0a-1cf3d1b6023b" width="250" height="250" alt="np"><br/>Member 2- Niraj Patil <br/>(ML Engineer)</td>
-<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/6c3c9a7d-ef18-44a0-9c7c-271717762021" width="250" height="250" alt="1000125200"><br/>Member 3- Chetan Patel <br/>(Database Administrator)</td>
-<td align="center" valign="center"><img src="https://github.com/user-attachments/assets/f1fc58ae-5e30-42d0-97c0-456c64bf8a23" width="250" height="250" alt="js"><br/>Member 4- Jay Shah <br/>(Frontend Developer)</td>
-</tr>
-</table>
 
 
 
 
 ## CS691 Spring 2026 Deliverables
 
-### Deliverables 1  
->  * [Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)
+### Sprint 0
+ **Deliverables 1**  
+>  **[Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)**
 
+### BurnDown Charts
+>  **[Sprint 0 Retrospective ](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
 
+### Team Agreement
+>  **[Team Agreement Doc](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/Team_Agreement.docx)**
 
+>  **[Team Agreement PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/team%20agreement.pdf)**
