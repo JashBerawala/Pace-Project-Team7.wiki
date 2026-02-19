@@ -142,7 +142,10 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 >  **[📄 Sprint 0 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Deliverable%201%20Sprint%200%20Presentation.pdf)**
 
 ### BurnDown Charts
->  **[Sprint 0 Burndown chart ](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
+>  **[Sprint 0 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Sprint%200%20Burndown%20chart.pdf)**
+
+### Retrospective 
+>  **[Sprint 0 Retrospective](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
 
 ### Team Agreement
 >  **[Team Agreement Doc](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/Team_Agreement.docx)**
