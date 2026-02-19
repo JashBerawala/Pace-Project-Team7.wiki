@@ -128,24 +128,25 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" width="40" height="40"/> | **npm** | Package manager |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" width="40" height="40"/> | **Postman** | API testing |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/> | **Jest** | Testing framework |
-
-
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="40" height="40"/> | **Jira** | Project management & sprint tracking |
 
 
 ## CS691 Spring 2026 Deliverables
 
 ### Sprint 0
  **Deliverables 1**  
->  **[Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25351739/Sprint.0.presentation.1.Final.pptx)**
+>  **[Download Sprint 0 Presentation Slides](https://github.com/user-attachments/files/25402474/Sprint.0.presentation.1.Final.pptx)**
 
 >  **[ View Sprint 0 Presentation Video](https://youtu.be/meg4YwK3rj0)**
 
 >  **[📄 Sprint 0 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Deliverable%201%20Sprint%200%20Presentation.pdf)**
 
 ### BurnDown Charts
->  **[Sprint 0 Retrospective ](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
+>  **[Sprint 0 Burndown chart ](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
 
 ### Team Agreement
 >  **[Team Agreement Doc](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/Team_Agreement.docx)**
 
 >  **[Team Agreement PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/team%20agreement.pdf)**
+
+### [Jira task](https://pace-facefind.atlassian.net/jira/software/projects/FF/boards/1)
