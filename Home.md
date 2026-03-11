@@ -141,6 +141,12 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 
 >  **[📄 Sprint 0 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Deliverable%201%20Sprint%200%20Presentation.pdf)**
 
+### Sprint 0
+ **Deliverables 1**  
+>  **[Download Sprint 0 Presentation Slides]**
+>  **[ View Sprint 0 Presentation Video]**
+>  **[📄 Sprint 0 Presentation Slides PDF]**
+
 ### BurnDown Charts
 >  **[Sprint 0 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Sprint%200%20Burndown%20chart.pdf)**
 
@@ -151,5 +157,17 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 >  **[Team Agreement Doc](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/Team_Agreement.docx)**
 
 >  **[Team Agreement PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/team%20agreement.pdf)**
+
+### Architecture Diagrams
+>  **[Architecture Diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/Architechture%20Diagram.png)**
+>  **[Class Diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/Class%20Diagram.png)**
+
+>  **[Context Diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/Context%20Diagram.png)**
+
+>  **[Er Diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/Er%20Diagram.png)**
+
+>  **[Sequence Diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/Sequence%20Diagram.png)**
+
+>  **[State diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/State%20diagram.png)**
 
 ### [Jira task](https://pace-facefind.atlassian.net/jira/software/projects/FF/boards/1)
