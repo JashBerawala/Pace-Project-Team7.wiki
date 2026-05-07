@@ -203,4 +203,10 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 
 >  **[State diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/State%20diagram.png)**
 
+##Additional Project Artifacts
+
+>  **[Test Cases](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/Test%20Cases%20PDF.pdf)**
+
+>  **[User Stories and Acceptance Criteria](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria.pdf)**
+
 ### [Jira task](https://pace-facefind.atlassian.net/jira/software/projects/FF/boards/1)
