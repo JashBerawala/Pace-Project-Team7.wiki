@@ -203,7 +203,7 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 
 >  **[State diagram](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Architecture%20Diagram/State%20diagram.png)**
 
-##Additional Project Artifacts
+## Additional Project Artifacts
 
 >  **[Test Cases](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/Test%20Cases%20PDF.pdf)**
 
