@@ -130,6 +130,14 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" height="40"/> | **Jest** | Testing framework |
 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" width="40" height="40"/> | **Jira** | Project management & sprint tracking |
 
+## **[MVP Demo Video](https://youtu.be/7bSM9blOFVU)**
+
+## Application Manual
+**[Installation Manual PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/FaceFind%20Installation%20Manual.pdf)**
+
+**[API Documentation](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/API_DOCUMENTATION.pdf)**
+
+**[FaceFind AI Technical Paper](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Project%20Artifacts/FaceFind%20Technical%20Paper.pdf)**
 
 ## CS691 Spring 2026 Deliverables
 
@@ -157,12 +165,26 @@ Eliminates hours of manual photo sorting for photographers while providing insta
 
 >  **[📄 Sprint 2 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%202/Deliverables%203%20PDF.pdf)**
 
+### Sprint 3
+ **Deliverables 4 (Final Deliverables)** 
+>  **[Download Sprint 3 Presentation Slides](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%203/Deliverables%204%20Presentation%20Ppt.pptx)**
+
+>  **[ View Sprint 3 Presentation Video](https://youtu.be/bLlO4LeNbzo)**
+
+>  **[📄 Sprint 3 Presentation Slides PDF](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%203/Deliverables%204%20Presentation%20Pdf.pdf)**
 
 ### BurnDown Charts
 >  **[Sprint 0 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Sprint%200%20Burndown%20chart.pdf)**
 
+>  **[Sprint 1 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Burndown%20Charts/Deliverable%203%20Burndown%20chart.pdf)**
+
+>  **[Sprint 2 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Burndown%20Charts/Deliverable%203%20Burndown%20chart.pdf)**
+
+>  **[Sprint 3 Burndown chart](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Burndown%20Charts/Deliverable%204%20Burndown%20chart.pdf)**
 ### Retrospective 
 >  **[Sprint 0 Retrospective](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Sprint%200/Restrospective.pdf)**
+
+>  **[Sprint 3 Retrospective](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Retrospectives/Deliverables%204%20Retrospectives.pdf)**
 
 ### Team Agreement
 >  **[Team Agreement Doc](https://github.com/JashBerawala/Pace-Project-Team7/blob/main/Team%20Agreement/Team_Agreement.docx)**
